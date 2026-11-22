@@ -1,0 +1,20 @@
+{
+  "name": "zloyplohoy",
+  "owner": {
+    "name": "Aleksei Sokolov"
+  },
+  "metadata": {
+    "description": "A collection of opinionated plugins for Claude Code",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "learn-by-building",
+      "source": "./plugins/learn-by-building",
+      "description": "Turn a topic into a guided study-and-build plan (concept → sandbox → apply → expand) that you execute yourself.",
+      "version": "0.1.0",
+      "category": "learning",
+      "keywords": ["learning", "study", "architecture", "mentoring"]
+    }
+  ]
+}

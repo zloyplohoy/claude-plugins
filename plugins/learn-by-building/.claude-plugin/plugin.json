@@ -1,0 +1,9 @@
+{
+  "name": "learn-by-building",
+  "description": "Turn a topic into a guided study-and-build plan (concept → sandbox → apply → expand) that you execute yourself.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Aleksei Sokolov"
+  },
+  "keywords": ["learning", "study", "architecture", "mentoring"]
+}
