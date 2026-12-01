@@ -15,6 +15,14 @@
       "version": "0.1.0",
       "category": "learning",
       "keywords": ["learning", "study", "architecture", "mentoring"]
+    },
+    {
+      "name": "ty-lsp-server",
+      "source": "./plugins/ty-lsp-server",
+      "description": "Python language server powered by Astral's ty, run via uvx.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["lsp", "python", "ty", "type-checker", "uv"]
     }
   ]
 }
