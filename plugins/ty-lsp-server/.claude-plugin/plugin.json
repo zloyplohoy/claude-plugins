@@ -5,7 +5,7 @@
   "author": {
     "name": "Aleksei Sokolov"
   },
-  "keywords": ["lsp", "python", "ty", "type-checker", "uv"],
+  "keywords": ["python", "lsp", "language-server", "type-checker", "ty", "astral"],
   "lspServers": {
     "ty": {
       "command": "uvx",

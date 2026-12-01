@@ -22,7 +22,7 @@
       "description": "Python language server powered by Astral's ty, run via uvx.",
       "version": "0.1.0",
       "category": "development",
-      "keywords": ["lsp", "python", "ty", "type-checker", "uv"]
+      "keywords": ["python", "lsp", "language-server", "type-checker", "ty", "astral"]
     }
   ]
 }
